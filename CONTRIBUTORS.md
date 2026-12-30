@@ -32,3 +32,4 @@ Your name goes here the moment your intro PR is merged. Welcome to the community
   ↑ Your name gets added here when your intro PR is merged.
   Each row represents a real human who took their first step into open source.
 -->
+| Zohara Fathima | [zoharafatima](https://github.com/zoharafatima) | [LinkedIn](|www.linkedin.com/in/zohara-fathima-a7190240b) |
